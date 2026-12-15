@@ -9,6 +9,6 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "renovate": "^45.32.2"
+    "renovate": "^45.38.0"
   }
 }
